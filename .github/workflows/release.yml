@@ -1,0 +1,36 @@
+name: Release aus APK erstellen
+
+on:
+  push:
+    branches: [main]
+    paths: ['apk/*.apk', 'apk/*.txt']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fehlende Releases anlegen (älteste zuerst)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          shopt -s nullglob
+          files=(apk/DiaKompass-*.apk)
+          [ ${#files[@]} -eq 0 ] && { echo "Keine APK gefunden"; exit 0; }
+          for f in $(printf '%s\n' "${files[@]}" | sed -E 's/.*-([0-9]+)\.apk$/\1 &/' | sort -n | cut -d' ' -f2); do
+            name=$(basename "$f" .apk)
+            ver=$(echo "$name" | sed -E 's/^DiaKompass-(.*)-[0-9]+$/\1/')
+            tag="v$ver"
+            if gh release view "$tag" >/dev/null 2>&1; then echo "$tag existiert schon"; continue; fi
+            if [ -f "apk/$name.txt" ]; then
+              gh release create "$tag" "$f" --title "DiaKompass $ver" --notes-file "apk/$name.txt" --latest
+            else
+              gh release create "$tag" "$f" --title "DiaKompass $ver" --notes "Update auf Version $ver" --latest
+            fi
+            echo "Release $tag erstellt"
+          done
