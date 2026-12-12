@@ -1,7 +1,0 @@
-Erste Version der Android-App:
-• Eigenes App-Symbol
-• Drei Widgets: Blutzucker, Heute, Schnellaktionen
-• Erinnerungen als echte Benachrichtigungen
-• Direkt-Aktionen am App-Symbol (lange drücken)
-• Sicherungen im Ordner Downloads/DiaKompass
-• Automatische Updates über GitHub

@@ -1,0 +1,1181 @@
+{
+ "schema": 1,
+ "stand": "2026-12-12",
+ "geprueft": "2026-12-12",
+ "kassen": {
+  "stand": "Stand Dezember 2026. Zusatzbeiträge: Liste aller Kassen auf Basis der Daten des GKV-Spitzenverbands (Januar 2026); viele Kassen ändern den Zusatzbeitrag zum 1. Januar 2027 – aktuelle Werte: ",
+  "liste": [
+   {
+    "n": "Techniker Krankenkasse (TK)",
+    "t": "Ersatzkasse",
+    "z": "2,69",
+    "g": "bundesweit",
+    "d": "TK-Plus-Programm (DMP) für Diabetes Typ 1 und Typ 2, in allen Bundesländern",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "Bis 200 € bar oder 400 € zweckgebunden; je Aktivität 1.000 Punkte = 10 € bar oder 20 € als TK-Gesundheitsdividende",
+    "x": [
+     "Vertrag „Frühzeitige Diagnostik und Behandlung von Begleiterkrankungen des Diabetes“: gezielte Untersuchungen u. a. auf Nervenschäden, Gefäßschäden und Fettleber (bei teilnehmenden Ärzten)",
+     "Hessen und Niedersachsen: Oska-App kostenfrei bei chronischer Nierenerkrankung",
+     "Besondere Versorgung bei Schwangerschaftsdiabetes (z. B. in Niedersachsen)"
+    ],
+    "top": true
+   },
+   {
+    "n": "BARMER",
+    "t": "Ersatzkasse",
+    "z": "3,29",
+    "g": "bundesweit",
+    "d": "„Besser-Leben-Programm“ (DMP) Diabetes Typ 1 und Typ 2, bundesweit",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "100 € Geldprämie, Top-Geldprämie bis 200 €; 100–150 Punkte je Aktivität, max. 1.000 Punkte pro Jahr",
+    "x": [
+     "Schulungen im DMP kostenlos",
+     "Gesundheits-Pass Diabetes kostenlos bestellbar",
+     "Persönliche Besser-Leben-Beratung: 0800 333004 327-391 (kostenfrei), dmp@barmer.de",
+     "Barmer Teledoktor-App (Videosprechstunde, Zweitmeinung)"
+    ],
+    "top": true
+   },
+   {
+    "n": "DAK-Gesundheit",
+    "t": "Ersatzkasse",
+    "z": "3,20",
+    "g": "bundesweit",
+    "d": "DAK-Gesundheitsprogramm (DMP) Diabetes Typ 1 und Typ 2, auch für Kinder",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "Ab 105 € bar, Zuschuss bis 500 €; Punkte ohne Obergrenze",
+    "x": [
+     "DAK-Vorsorgeprogramm für Menschen mit Diabetes: fünf Extra-Untersuchungen (Testpflaster zur Schweißsekretion, spezielle Blutdruckmessungen für die Gefäße, Labor und Ultraschall der Leber, Urintests, Miktionstagebuch) – sonst privat zu zahlen, für Teilnehmende übernommen",
+     "Strukturiertes Medikationsmanagement bei fünf oder mehr Dauermedikamenten",
+     "Kostenbeteiligung an der Diabetes-App mySugr (Bedingungen bei der DAK)",
+     "Diabetes- und Insulinpass in den Servicezentren",
+     "Service rund um die Uhr: 040 325 325 555"
+    ],
+    "top": true
+   },
+   {
+    "n": "KKH Kaufmännische Krankenkasse",
+    "t": "Ersatzkasse",
+    "z": "3,78",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2 („Länger gesünder leben“)",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "Ca. 70 € Geld (140 € als Gesundheitsbudget)",
+    "x": [
+     "Programm „Früherkennung bei Diabetes“ zur frühen Erkennung von Begleiterkrankungen, Info: 0800 5548640554",
+     "Versorgungsangebot bei Schwangerschaftsdiabetes ohne Zusatzkosten",
+     "DMP-Versorgungsteam: 0345 685880-5055, dmp@kkh.de"
+    ],
+    "top": true
+   },
+   {
+    "n": "hkk Handelskrankenkasse",
+    "t": "Ersatzkasse",
+    "z": "2,59",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "150 € (zweckgebunden 280 €), Sofortbonus",
+    "x": [
+     "Niedrigster Zusatzbeitrag unter den großen bundesweit geöffneten Kassen (2026)"
+    ],
+    "top": true
+   },
+   {
+    "n": "HEK – Hanseatische Krankenkasse",
+    "t": "Ersatzkasse",
+    "z": "2,89",
+    "g": "bundesweit",
+    "d": "„Besser leben“-Programme: DMP Diabetes Typ 1 und Typ 2, bundesweit",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "125 € bar oder 250 € zweckgebunden",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "AOK Bayern",
+    "t": "AOK",
+    "z": "2,69",
+    "g": "Bayern",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "Bis 230 €",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)",
+     "Geringere Zuzahlungs-Belastungsgrenze (1 % statt 2 %) für DMP-Teilnehmende ohne zusätzliches Attest"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Baden-Württemberg",
+    "t": "AOK",
+    "z": "2,99",
+    "g": "Baden-Württemberg",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "120 € Geldprämie (Punkteprogramm)",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK PLUS",
+    "t": "AOK",
+    "z": "3,10",
+    "g": "Sachsen, Thüringen",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2; zusätzlich Modul Herzinsuffizienz",
+    "db": "",
+    "b": "Bis 300 € Geldprämie oder 600 € zweckgebunden (je nach Quelle 240 / 480 €)",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK NordWest",
+    "t": "AOK",
+    "z": "2,99",
+    "g": "Nordrhein-Westfalen, Schleswig-Holstein",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Bis 200 €",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Niedersachsen",
+    "t": "AOK",
+    "z": "2,98",
+    "g": "Niedersachsen",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Ca. 100 € (10 € je Maßnahme, 1 Punkt = 1 €)",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Rheinland/Hamburg",
+    "t": "AOK",
+    "z": "3,29",
+    "g": "Hamburg, Nordrhein-Westfalen",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "10 € oder 30 € je Maßnahme (Fit+)",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Nordost",
+    "t": "AOK",
+    "z": "3,50",
+    "g": "Berlin, Brandenburg, Mecklenburg-Vorpommern",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "100 Bonuspunkte = 1 €",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Hessen",
+    "t": "AOK",
+    "z": "2,98",
+    "g": "Hessen",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "40 € Prämie bei dreijähriger DMP-Teilnahme",
+    "b": "Bis 300 € Barprämie",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Rheinland-Pfalz/Saarland",
+    "t": "AOK",
+    "z": "2,47",
+    "g": "Rheinland-Pfalz, Saarland",
+    "d": "DMP Diabetes Typ 2 in beiden Ländern, Typ 1 nur in Rheinland-Pfalz",
+    "db": "",
+    "b": "Über 350 € (Cashback), Starterbonus 15 €",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Sachsen-Anhalt",
+    "t": "AOK",
+    "z": "2,89",
+    "g": "Sachsen-Anhalt",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Bis 200 €",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "AOK Bremen/Bremerhaven",
+    "t": "AOK",
+    "z": "3,29",
+    "g": "Bremen",
+    "d": "AOK-Curaplan: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Geldprämie je nach Punktestand",
+    "x": [
+     "AOK Online-Coach Diabetes (Typ 2), für Versicherte kostenlos",
+     "Kostenlose Patienten-Begleitbücher zu Diabetes Typ 1 und Typ 2 (Download)"
+    ],
+    "top": true
+   },
+   {
+    "n": "IKK classic",
+    "t": "IKK",
+    "z": "3,40",
+    "g": "bundesweit",
+    "d": "IKK Promed: DMP Diabetes Typ 1 und Typ 2; intensivierte DMP-Betreuung für Typ 2 mit hohem Unterstützungsbedarf",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "100 € bar (zweckgebunden bis 300 €)",
+    "x": [
+     "„Digitaler Diabetesführerschein“: Online-Programm mit zehn Modulen für Typ 2",
+     "Telemedizinisches Coaching-Programm (TeLiPro, mit dem DITG) für Typ 2 mit Adipositas über teilnehmende Praxen",
+     "Promed-Newsletter mit Diabetes-Themen"
+    ],
+    "top": true
+   },
+   {
+    "n": "IKK gesund plus",
+    "t": "IKK",
+    "z": "3,39",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "Bonus in Höhe von 20 % der gesetzlichen Zuzahlungen",
+    "b": "140 € (70 € Vorsorge + 70 € Vital)",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "IKK Südwest",
+    "t": "IKK",
+    "z": "3,25",
+    "g": "Hessen, Rheinland-Pfalz, Saarland",
+    "d": "IKKpromed: DMP Diabetes Typ 1 und Typ 2",
+    "db": "10 € oder 20 € jährlich über den IKK-Gesundheitsbonus",
+    "b": "Ca. 60 € (je nach Programm bis 300 €)",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "BIG direkt gesund",
+    "t": "IKK",
+    "z": "3,69",
+    "g": "bundesweit",
+    "d": "DMP bzw. Behandlungsprogramm mit vernetzten Ärzten und Kliniken",
+    "db": "10 € je vollständig teilgenommenem Quartal (bis 40 € pro Jahr)",
+    "b": "225 € (im ersten Jahr bis 310 €)",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "KNAPPSCHAFT",
+    "t": "Knappschaft",
+    "z": "4,30",
+    "g": "bundesweit",
+    "d": "„gut DABEI“: DMP Diabetes Typ 2 bundesweit, Typ 1 regional",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "120 € (Gesundheitskonto gesundPlus)",
+    "x": [
+     "DMP-Service-Telefon 0800 0200506 (kostenfrei; Mo–Do 8–16 Uhr, Fr 8–14 Uhr)",
+     "53 Geschäftsstellen, barrierefreies Telefonieren"
+    ],
+    "top": true
+   },
+   {
+    "n": "SBK Siemens-Betriebskrankenkasse",
+    "t": "BKK",
+    "z": "3,80",
+    "g": "bundesweit",
+    "d": "SBK-MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
+    "b": "Kein Höchstbetrag: 5 € je Vorsorge/Impfung, 10 € für Zahnreinigung und Sport",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "Bosch BKK",
+    "t": "BKK",
+    "z": "3,18",
+    "g": "Baden-Württemberg, Bayern, Berlin, Brandenburg, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Thüringen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "Bis 90 % der Zuzahlungen zurück, max. 100 € pro Jahr (bei Teilnahme an BKK MedPlus, mit Belegen)",
+    "b": "150 € bar oder 300 € Cashback",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "Mobil Krankenkasse",
+    "t": "BKK",
+    "z": "3,89",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "200 € (100 € Barprämie + 100 € Starterbonus), im ersten Jahr bis 300 €",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "VIACTIV Krankenkasse",
+    "t": "BKK",
+    "z": "4,19",
+    "g": "bundesweit",
+    "d": "VIACTIV MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "110 € (plus 10 € je Impfung)",
+    "x": [],
+    "top": true
+   },
+   {
+    "n": "BKK GILDEMEISTER SEIDENSTICKER",
+    "t": "BKK",
+    "z": "3,40",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2 plus Beratungsprogramm",
+    "db": "",
+    "b": "150 € (zweckgebunden 300 €)",
+    "x": [
+     "Persönlicher Gesundheitscoach mit regelmäßigen Telefonaten"
+    ],
+    "top": true
+   },
+   {
+    "n": "BKK firmus",
+    "t": "BKK",
+    "z": "2,18",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "30 € Gesundheitsbonus; 5 € je Vorsorge, unbegrenzt",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Faber-Castell & Partner",
+    "t": "BKK",
+    "z": "2,48",
+    "g": "Bayern",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "100 € (zweckgebunden 150 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Technoform",
+    "t": "BKK",
+    "z": "2,49",
+    "g": "Baden-Württemberg, Bayern, Niedersachsen, Rheinland-Pfalz",
+    "d": "DMP (Details bei der Kasse)",
+    "db": "",
+    "b": "150 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Public",
+    "t": "BKK",
+    "z": "2,50",
+    "g": "Hamburg, Niedersachsen, Nordrhein-Westfalen",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "5 oder 10 € je Maßnahme",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "TUI BKK",
+    "t": "BKK",
+    "z": "2,50",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "5 oder 10 € je Maßnahme; 5 € je Aktivität",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Audi BKK",
+    "t": "BKK",
+    "z": "2,60",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "120 € (10 € je Maßnahme)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Pfaff",
+    "t": "BKK",
+    "z": "2,78",
+    "g": "Rheinland-Pfalz",
+    "d": "BKK MedPlus: DMP Diabetes",
+    "db": "",
+    "b": "100 € (ab 18 Jahren, mind. 3 Maßnahmen)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Schwarzwald-Baar-Heuberg (BKK SBH)",
+    "t": "BKK",
+    "z": "2,79",
+    "g": "Baden-Württemberg",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "200 € (20 € je Maßnahme)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "WMF BKK",
+    "t": "BKK",
+    "z": "2,85",
+    "g": "bundesweit",
+    "d": "DMP-Programme nach § 137f SGB V",
+    "db": "",
+    "b": "50 € für Verein/Studio; 5 € je weitere Maßnahme",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "SKD BKK",
+    "t": "BKK",
+    "z": "2,98",
+    "g": "Baden-Württemberg, Bayern, Berlin, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Saarland, Sachsen, Schleswig-Holstein",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "80 € (30 € + 50 € Fitnessbonus)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Freudenberg",
+    "t": "BKK",
+    "z": "2,99",
+    "g": "Baden-Württemberg, Bayern, Berlin, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Sachsen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Bis 200 € (Fit4Sports+)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Linde",
+    "t": "BKK",
+    "z": "2,99",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Über 180 € (FitBonus+)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Salus BKK",
+    "t": "BKK",
+    "z": "2,99",
+    "g": "bundesweit",
+    "d": "DMP Diabetes mellitus",
+    "db": "",
+    "b": "160 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK VDN",
+    "t": "BKK",
+    "z": "3,19",
+    "g": "Hamburg, Nordrhein-Westfalen, Sachsen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2; optional Vereinbarung zum diabetischen Fußsyndrom",
+    "db": "",
+    "b": "200 € (Zuschüsse bis 400 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Bertelsmann BKK",
+    "t": "BKK",
+    "z": "3,20",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Vorsorge- und Aktivbonus getrennt",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Debeka BKK",
+    "t": "BKK",
+    "z": "3,25",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "10 € je Vorsorge, 5 € je Prävention, unbegrenzt",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Continentale BKK",
+    "t": "BKK",
+    "z": "3,33",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "190 € (Zuschuss bis 380 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Akzo Nobel Bayern",
+    "t": "BKK",
+    "z": "3,39",
+    "g": "Bayern",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "60 € plus je 15 € für ausgewählte Untersuchungen",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK EUREGIO",
+    "t": "BKK",
+    "z": "3,39",
+    "g": "Hamburg, Nordrhein-Westfalen",
+    "d": "DMP (Details bei der Kasse)",
+    "db": "",
+    "b": "10 € je Leistung",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK ZF & Partner",
+    "t": "BKK",
+    "z": "3,40",
+    "g": "Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Thüringen",
+    "d": "BKK MedPlus: DMP Diabetes",
+    "db": "",
+    "b": "10 € je Maßnahme, ohne Limit",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK exklusiv",
+    "t": "BKK",
+    "z": "3,49",
+    "g": "Baden-Württemberg, Bayern, Berlin, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Sachsen",
+    "d": "DMP (Details bei der Kasse)",
+    "db": "",
+    "b": "Bis 50 € Präventionsbonus plus Vorsorgebonus",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "R+V Betriebskrankenkasse",
+    "t": "BKK",
+    "z": "3,49",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Über 100 € (cash4health)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK mkk",
+    "t": "BKK",
+    "z": "3,50",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "70 € (zweckgebunden 100 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Novitas BKK",
+    "t": "BKK",
+    "z": "3,60",
+    "g": "bundesweit",
+    "d": "BKK MedPlus (Wahltarif DMP): Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "100 € bar oder 300 € zweckgebunden",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BAHN-BKK",
+    "t": "BKK",
+    "z": "3,65",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "30 € für die ersten 3 Aktivitäten, 5 € je weitere",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Pronova BKK",
+    "t": "BKK",
+    "z": "3,70",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Ca. 170–220 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BERGISCHE KRANKENKASSE",
+    "t": "BKK",
+    "z": "3,79",
+    "g": "Hamburg, Nordrhein-Westfalen",
+    "d": "DMP Diabetes Typ 1 und Typ 2 (kostenfrei)",
+    "db": "",
+    "b": "130 € (zweckgebunden 300 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK ProVita",
+    "t": "BKK",
+    "z": "3,79",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Bis 200 € (BonusPlus)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "vivida bkk",
+    "t": "BKK",
+    "z": "3,79",
+    "g": "bundesweit",
+    "d": "MedPLUS DMP: Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "150 € (zweckgebunden 300 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Diakonie",
+    "t": "BKK",
+    "z": "3,80",
+    "g": "Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Sachsen, Sachsen-Anhalt, Schleswig-Holstein",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "100 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "mhplus Krankenkasse",
+    "t": "BKK",
+    "z": "3,86",
+    "g": "Baden-Württemberg, Bayern, Berlin, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "280–290 € (Rechnungsbonus bis 435 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK DürkoppAdler",
+    "t": "BKK",
+    "z": "3,88",
+    "g": "Nordrhein-Westfalen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "10 € je Maßnahme",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK VerbundPlus",
+    "t": "BKK",
+    "z": "3,89",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2 (Typ 1 für Kinder)",
+    "db": "",
+    "b": "50 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Melitta hmr",
+    "t": "BKK",
+    "z": "3,90",
+    "g": "Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Sachsen, Sachsen-Anhalt, Schleswig-Holstein",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Ca. 100 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Pfalz",
+    "t": "BKK",
+    "z": "3,90",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "160 € (20 € je Vorsorge)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Heimat Krankenkasse",
+    "t": "BKK",
+    "z": "3,90",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "7,50 € je Vorsorge/Impfung, 25 € für Gesundheitsverhalten",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "SECURVITA BKK",
+    "t": "BKK",
+    "z": "3,90",
+    "g": "Baden-Württemberg, Bayern, Berlin, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen",
+    "d": "DMP-Programme nach § 137f SGB V",
+    "db": "",
+    "b": "100 € (zweckgebunden 200 €)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "energie-BKK",
+    "t": "BKK",
+    "z": "3,98",
+    "g": "bundesweit",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2 (Typ 1 auch für Kinder), mit BKK-MediService",
+    "db": "",
+    "b": "Aktivbonus 70 €, Vorsorge 10 € je Maßnahme",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Scheufelen",
+    "t": "BKK",
+    "z": "3,99",
+    "g": "Baden-Württemberg",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "185 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Wirtschaft & Finanzen",
+    "t": "BKK",
+    "z": "3,99",
+    "g": "Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2, auch für Eltern erkrankter Kinder",
+    "db": "",
+    "b": "Ca. 200 € (20 € je Maßnahme)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "IKK – Die Innovationskasse",
+    "t": "IKK",
+    "z": "4,30",
+    "g": "bundesweit",
+    "d": "DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "300 € (16–34 Jahre) bzw. 350 € (ab 35 Jahren)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Werra-Meissner",
+    "t": "BKK",
+    "z": "4,35",
+    "g": "Bayern, Hessen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "50 €",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "IKK Brandenburg und Berlin",
+    "t": "IKK",
+    "z": "4,35",
+    "g": "Berlin, Brandenburg",
+    "d": "IKKpromed: DMP Diabetes Typ 2 (weitere Programme bei der Kasse)",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Herkules",
+    "t": "BKK",
+    "z": "4,38",
+    "g": "Bayern, Hessen, Niedersachsen",
+    "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
+    "db": "",
+    "b": "Über 400 € (Punkte, ab 18 Jahren)",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK24",
+    "t": "BKK",
+    "z": "4,39",
+    "g": "bundesweit",
+    "d": "DMP (Details bei der Kasse)",
+    "db": "",
+    "b": "100 € plus 10 € je Maßnahme",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "SVLFG – Landwirtschaftliche Krankenkasse",
+    "t": "Sonstige",
+    "z": "–",
+    "g": "nur für Versicherte aus Landwirtschaft, Forsten und Gartenbau",
+    "d": "DMP über die Landwirtschaftliche Krankenkasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Krones BKK",
+    "t": "BKK",
+    "z": "2,20",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Koenig & Bauer BKK",
+    "t": "BKK",
+    "z": "2,48",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK EVM",
+    "t": "BKK",
+    "z": "2,50",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Ernst & Young BKK",
+    "t": "BKK",
+    "z": "2,75",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK PricewaterhouseCoopers",
+    "t": "BKK",
+    "z": "2,80",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK MTU",
+    "t": "BKK",
+    "z": "2,80",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Würth",
+    "t": "BKK",
+    "z": "2,89",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Südzucker BKK",
+    "t": "BKK",
+    "z": "2,90",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "KARL MAYER BKK",
+    "t": "BKK",
+    "z": "2,99",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK EWE",
+    "t": "BKK",
+    "z": "3,19",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Miele",
+    "t": "BKK",
+    "z": "3,20",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Mercedes-Benz BKK",
+    "t": "BKK",
+    "z": "3,20",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Groz-Beckert",
+    "t": "BKK",
+    "z": "3,40",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Deutsche Bank AG",
+    "t": "BKK",
+    "z": "3,40",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Salzgitter",
+    "t": "BKK",
+    "z": "3,50",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK B. Braun Aesculap",
+    "t": "BKK",
+    "z": "3,65",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BMW BKK",
+    "t": "BKK",
+    "z": "3,90",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "Merck BKK",
+    "t": "BKK",
+    "z": "3,97",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK Rieker.RICOSTA.Weisser",
+    "t": "BKK",
+    "z": "4,20",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   },
+   {
+    "n": "BKK MAHLE",
+    "t": "BKK",
+    "z": "4,20",
+    "g": "nur für Mitarbeitende",
+    "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
+    "db": "",
+    "b": "",
+    "x": [],
+    "top": false
+   }
+  ],
+  "gleich": [
+   "DMP Diabetes Typ 1 und Typ 2 ist bei allen Kassen freiwillig und kostenlos. Die Inhalte (Kontrollen, Schulungen, Fuß- und Augenuntersuchungen) legt der G-BA einheitlich fest.",
+   "Insulin, Pens, Nadeln und verordnete Medikamente zahlen alle Kassen; Zuzahlung 10 % (mind. 5 €, max. 10 € je Packung).",
+   "Teststreifen bei Insulintherapie, CGM bei intensivierter Insulintherapie (nach G-BA-Richtlinie) und Insulinpumpen bei medizinischer Indikation: gleiche Regeln bei allen Kassen, jeweils mit Verordnung bzw. Antrag.",
+   "Strukturierte Diabetes-Schulungen sind Kassenleistung.",
+   "Belastungsgrenze für Zuzahlungen: 1 % statt 2 % des Bruttoeinkommens bei schwerwiegender chronischer Erkrankung (Rechner weiter unten).",
+   "Digitale Gesundheitsanwendungen (DiGA) auf Rezept zahlen alle gesetzlichen Kassen.",
+   "Unterschiede gibt es beim Zusatzbeitrag, im Bonusprogramm, bei Prämien für die DMP-Teilnahme, bei eigenen Coaching- und Vorsorgeprogrammen und bei Selektivverträgen mit Ärzten."
+  ]
+ },
+ "leistungen": {
+  "stand": "29.11.2026",
+  "themen": [
+   {
+    "id": "dmp",
+    "title": "Disease-Management-Programm (DMP) Diabetes",
+    "text": "Strukturiertes Behandlungsprogramm für Typ 1 und Typ 2 mit regelmäßigen Kontrollen (z. B. HbA1c, Augen-, Nieren- und Fußuntersuchungen), Zielvereinbarungen und Schulungsanspruch. Die Teilnahme ist freiwillig und für Versicherte gesetzlicher Kassen kostenlos.",
+    "tip": "Frage deine Hausarzt- oder Diabetespraxis nach der DMP-Einschreibung."
+   },
+   {
+    "id": "strips",
+    "title": "Blutzucker-Teststreifen & Zubehör",
+    "text": "Bei insulinbehandeltem Diabetes werden Teststreifen, Stechhilfe und Lanzetten in der Regel von der GKV übernommen. Bei Typ 2 ohne Insulin ist die Erstattung nur in begründeten Ausnahmen vorgesehen (z. B. Therapieumstellung, Instabilität).",
+    "tip": "Menge und Begründung stehen im Rezept – bei Ablehnung Rücksprache mit der Praxis."
+   },
+   {
+    "id": "cgm",
+    "title": "Kontinuierliche Glukosemessung (CGM / isCGM)",
+    "text": "CGM-Systeme sind Kassenleistung bei intensivierter Insulintherapie nach Richtlinie des G-BA. Die genauen Voraussetzungen wurden mehrfach erweitert – aktuelle Fassung bitte beim G-BA bzw. der Kasse prüfen. Eine ärztliche Verordnung ist nötig.",
+    "tip": "Die Verordnung sollte Diagnose, Therapieform und Begründung enthalten."
+   },
+   {
+    "id": "insulin",
+    "title": "Insulin, Pens & Nadeln",
+    "text": "Verordnete Insuline und Pen-Nadeln sind Kassenleistung. Für Arzneimittel gilt die gesetzliche Zuzahlung (10 % des Preises, mindestens 5 €, höchstens 10 € je Packung). Es kann Festbetrags- und Rabattvertragsregeln geben.",
+    "tip": "Bei Mehrfachverordnung ggf. Zuzahlungsbefreiung beantragen."
+   },
+   {
+    "id": "pump",
+    "title": "Insulinpumpe (CSII) & AID-Systeme",
+    "text": "Insulinpumpen und automatisierte Insulinabgabe können bei medizinischer Indikation erstattet werden. Meist ist ein Antrag mit ärztlicher Begründung bei der Kasse nötig; die Genehmigung kann einige Wochen dauern.",
+    "tip": "Bei Ablehnung: Widerspruch einlegen (Frist 1 Monat) – Beratungsstellen helfen."
+   },
+   {
+    "id": "training",
+    "title": "Schulungen",
+    "text": "Diabetes-Schulungen (z. B. Typ 1 / Typ 2, ICT, Hypoglykämie-Wahrnehmung) sind Kassenleistung, besonders im Rahmen des DMP. Die Verordnung erfolgt über die Diabetespraxis.",
+    "tip": "Auch Auffrischungsschulungen sind möglich."
+   },
+   {
+    "id": "foot",
+    "title": "Fußversorgung",
+    "text": "Bei diabetischem Fußsyndrom gibt es Anspruch auf Fußbehandlung durch Podologen (medizinische Fußpflege) sowie orthopädische Schuhe bei entsprechender Indikation, jeweils auf Verordnung.",
+    "tip": "Täglich Füße kontrollieren; Veränderungen sofort ärztlich abklären."
+   },
+   {
+    "id": "sport",
+    "title": "Bewegung & Reha",
+    "text": "Ärztlich verordneter Rehabilitationssport und Funktionstraining können bezuschusst werden; viele Kassen fördern zusätzlich Gesundheitskurse (Bonusprogramme).",
+    "tip": "Frage deine Kasse nach Bonusprogrammen und Kursen."
+   },
+   {
+    "id": "copay",
+    "title": "Zuzahlung & Belastungsgrenze",
+    "text": "Zuzahlungen sind auf 2 % der jährlichen Bruttoeinnahmen zum Lebensunterhalt begrenzt, bei schwerwiegender chronischer Erkrankung auf 1 %. Vom Einkommen werden Freibeträge für Angehörige abgezogen. Bei Überschreitung erfolgt Befreiung.",
+    "tip": "Quittungen sammeln und Befreiung bei der Kasse beantragen."
+   }
+  ],
+  "hinweise": [
+   "Diese Übersicht ist eine Orientierung. Verbindlich sind Richtlinien, Satzung und Entscheidung deiner Krankenkasse.",
+   "Bei Ablehnung eines Antrags: schriftlichen Bescheid verlangen und innerhalb eines Monats Widerspruch einlegen.",
+   "Private Versicherungen und Beihilfe können abweichen – Tarifbedingungen prüfen."
+  ]
+ },
+ "aktuelles": [
+  {
+   "id": "2026-12-12-app-aktualisierung",
+   "datum": "2026-12-12",
+   "kategorie": "App",
+   "titel": "DiaKompass hält sich jetzt selbst aktuell",
+   "text": "Krankenkassen-Daten (Zusatzbeiträge, DMP-Prämien, Bonusprogramme), die Leistungsübersicht der gesetzlichen Kassen und wichtige Neuerungen rund um Diabetes werden ab jetzt monatlich geprüft und hier angezeigt – mit Quelle.",
+   "quelle": "",
+   "quelleName": ""
+  }
+ ]
+}

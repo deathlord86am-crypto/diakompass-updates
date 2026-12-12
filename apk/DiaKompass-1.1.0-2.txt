@@ -1,0 +1,3 @@
+Neu in Version 1.1.0:
+• „Neu & geändert“ auf der Startseite: Neuerungen bei Krankenkassen, Leistungen und rund um Diabetes – mit Quelle
+• Krankenkassen-Vergleich und Leistungsübersicht werden jetzt automatisch aktuell gehalten (ohne App-Update)
