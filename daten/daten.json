@@ -1158,6 +1158,42 @@
  },
  "aktuelles": [
   {
+   "id": "2026-12-13-zb2027-knappschaft",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "KNAPPSCHAFT senkt Zusatzbeitrag ab 1. Januar 2027",
+   "text": "Die Vertreterversammlung der KNAPPSCHAFT hat beschlossen, den Zusatzbeitrag ab 1. Januar 2027 von 4,30 % auf 3,50 % zu senken (vorbehaltlich der Genehmigung durch das Bundesamt für Soziale Sicherung). Bis Jahresende gilt im Kassenvergleich noch der bisherige Wert.",
+   "quelle": "https://www.krankenkassen-direkt.de/news/mitteilung/KNAPPSCHAFT-Strategische-Neuausrichtung-zeigt-Wirkung-4701832.html",
+   "quelleName": "Pressemitteilung KNAPPSCHAFT (kkdirekt)"
+  },
+  {
+   "id": "2026-12-13-zb2027-bahn-bkk",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "BAHN-BKK senkt Zusatzbeitrag ab 1. Januar 2027",
+   "text": "Der Verwaltungsrat der BAHN-BKK hat am 10. Dezember 2026 beschlossen, den Zusatzbeitrag ab 1. Januar 2027 von 3,65 % auf 3,10 % zu senken. Bis Jahresende gilt im Kassenvergleich noch der bisherige Wert.",
+   "quelle": "https://www.bahn-bkk.de/die-bahn-bkk/presse/pressemitteilung-10-12-2026.html",
+   "quelleName": "Pressemitteilung BAHN-BKK"
+  },
+  {
+   "id": "2026-12-13-zb2027-energie-bkk",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "energie-BKK senkt Zusatzbeitrag ab 1. Januar 2027",
+   "text": "Der Verwaltungsrat der energie-BKK hat am 9. Dezember 2026 beschlossen, den Zusatzbeitrag ab 1. Januar 2027 von 3,98 % auf 3,64 % zu senken. Bis Jahresende gilt im Kassenvergleich noch der bisherige Wert.",
+   "quelle": "https://www.krankenkassen-direkt.de/news/mitteilung/energie-BKK-senkt-Zusatzbeitrag-zum-1-Januar-2027-auf-3-64-Prozent-4713984.html",
+   "quelleName": "Pressemitteilung energie-BKK (kkdirekt)"
+  },
+  {
+   "id": "2026-12-13-zb2027-angekuendigt",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "Weitere Kassen kündigen Werte ab 1. Januar 2027 an",
+   "text": "Noch nicht endgültig beschlossen, aber angekündigt: BKK24 3,84 % (bisher 4,39 %), BIG direkt gesund 3,39 % (bisher 3,69 %) und pronova BKK 3,60 % (bisher 3,70 %). TK, BARMER, DAK-Gesundheit und IKK classic wollen ihren Zusatzbeitrag ab 1. Januar 2027 stabil halten; die Verwaltungsräte entscheiden bis Mitte/Ende Dezember.",
+   "quelle": "https://www.krankenkasseninfo.de/ratgeber/nachrichten/zusatzbeitrag-2027-sechs-krankenkassen-stellen-senkung-in-aussicht-62843.html",
+   "quelleName": "krankenkasseninfo.de"
+  },
+  {
    "id": "2026-12-13-zuzahlung-2027",
    "datum": "2026-12-13",
    "kategorie": "Recht",
