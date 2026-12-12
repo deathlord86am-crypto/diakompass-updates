@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "stand": "2026-12-12",
- "geprueft": "2026-12-12",
+ "stand": "2026-12-13",
+ "geprueft": "2026-12-13",
  "kassen": {
-  "stand": "Stand Dezember 2026. Zusatzbeiträge: Liste aller Kassen auf Basis der Daten des GKV-Spitzenverbands (Januar 2026); viele Kassen ändern den Zusatzbeitrag zum 1. Januar 2027 – aktuelle Werte: ",
+  "stand": "Stand Dezember 2026. Zusatzbeiträge laut Kassenliste des GKV-Spitzenverbands (Stand 07.12.2026); viele Kassen legen ihren Zusatzbeitrag für 2027 erst Mitte bis Ende Dezember fest – aktuelle Werte: ",
   "liste": [
    {
     "n": "Techniker Krankenkasse (TK)",
@@ -250,7 +250,7 @@
    {
     "n": "IKK classic",
     "t": "IKK",
-    "z": "3,40",
+    "z": "3,85",
     "g": "bundesweit",
     "d": "IKK Promed: DMP Diabetes Typ 1 und Typ 2; intensivierte DMP-Betreuung für Typ 2 mit hohem Unterstützungsbedarf",
     "db": "Kein Geldbonus speziell für die DMP-Teilnahme veröffentlicht",
@@ -276,7 +276,7 @@
    {
     "n": "IKK Südwest",
     "t": "IKK",
-    "z": "3,25",
+    "z": "3,87",
     "g": "Hessen, Rheinland-Pfalz, Saarland",
     "d": "IKKpromed: DMP Diabetes Typ 1 und Typ 2",
     "db": "10 € oder 20 € jährlich über den IKK-Gesundheitsbonus",
@@ -391,7 +391,7 @@
    {
     "n": "BKK Technoform",
     "t": "BKK",
-    "z": "2,49",
+    "z": "3,49",
     "g": "Baden-Württemberg, Bayern, Niedersachsen, Rheinland-Pfalz",
     "d": "DMP (Details bei der Kasse)",
     "db": "",
@@ -468,7 +468,7 @@
    {
     "n": "SKD BKK",
     "t": "BKK",
-    "z": "2,98",
+    "z": "3,65",
     "g": "Baden-Württemberg, Bayern, Berlin, Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Saarland, Sachsen, Schleswig-Holstein",
     "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
     "db": "",
@@ -501,7 +501,7 @@
    {
     "n": "Salus BKK",
     "t": "BKK",
-    "z": "2,99",
+    "z": "3,29",
     "g": "bundesweit",
     "d": "DMP Diabetes mellitus",
     "db": "",
@@ -829,20 +829,9 @@
     "top": false
    },
    {
-    "n": "IKK Brandenburg und Berlin",
-    "t": "IKK",
-    "z": "4,35",
-    "g": "Berlin, Brandenburg",
-    "d": "IKKpromed: DMP Diabetes Typ 2 (weitere Programme bei der Kasse)",
-    "db": "",
-    "b": "",
-    "x": [],
-    "top": false
-   },
-   {
     "n": "BKK Herkules",
     "t": "BKK",
-    "z": "4,38",
+    "z": "3,48",
     "g": "Bayern, Hessen, Niedersachsen",
     "d": "BKK MedPlus: DMP Diabetes Typ 1 und Typ 2",
     "db": "",
@@ -941,7 +930,7 @@
    {
     "n": "BKK Würth",
     "t": "BKK",
-    "z": "2,89",
+    "z": "3,40",
     "g": "nur für Mitarbeitende",
     "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
     "db": "",
@@ -952,7 +941,7 @@
    {
     "n": "Südzucker BKK",
     "t": "BKK",
-    "z": "2,90",
+    "z": "3,50",
     "g": "nur für Mitarbeitende",
     "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
     "db": "",
@@ -1007,7 +996,7 @@
    {
     "n": "BKK Groz-Beckert",
     "t": "BKK",
-    "z": "3,40",
+    "z": "4,20",
     "g": "nur für Mitarbeitende",
     "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
     "db": "",
@@ -1051,7 +1040,7 @@
    {
     "n": "BMW BKK",
     "t": "BKK",
-    "z": "3,90",
+    "z": "2,90",
     "g": "nur für Mitarbeitende",
     "d": "BKK MedPlus bzw. DMP – Details bei der Kasse",
     "db": "",
@@ -1095,7 +1084,7 @@
   ],
   "gleich": [
    "DMP Diabetes Typ 1 und Typ 2 ist bei allen Kassen freiwillig und kostenlos. Die Inhalte (Kontrollen, Schulungen, Fuß- und Augenuntersuchungen) legt der G-BA einheitlich fest.",
-   "Insulin, Pens, Nadeln und verordnete Medikamente zahlen alle Kassen; Zuzahlung 10 % (mind. 5 €, max. 10 € je Packung).",
+   "Insulin, Pens, Nadeln und verordnete Medikamente zahlen alle Kassen; Zuzahlung 10 % (mind. 5 €, max. 10 € je Packung), ab 1. Januar 2027 mind. 7,50 €, max. 15 €.",
    "Teststreifen bei Insulintherapie, CGM bei intensivierter Insulintherapie (nach G-BA-Richtlinie) und Insulinpumpen bei medizinischer Indikation: gleiche Regeln bei allen Kassen, jeweils mit Verordnung bzw. Antrag.",
    "Strukturierte Diabetes-Schulungen sind Kassenleistung.",
    "Belastungsgrenze für Zuzahlungen: 1 % statt 2 % des Bruttoeinkommens bei schwerwiegender chronischer Erkrankung (Rechner weiter unten).",
@@ -1104,7 +1093,7 @@
   ]
  },
  "leistungen": {
-  "stand": "29.11.2026",
+  "stand": "13.12.2026",
   "themen": [
    {
     "id": "dmp",
@@ -1115,7 +1104,7 @@
    {
     "id": "strips",
     "title": "Blutzucker-Teststreifen & Zubehör",
-    "text": "Bei insulinbehandeltem Diabetes werden Teststreifen, Stechhilfe und Lanzetten in der Regel von der GKV übernommen. Bei Typ 2 ohne Insulin ist die Erstattung nur in begründeten Ausnahmen vorgesehen (z. B. Therapieumstellung, Instabilität).",
+    "text": "Bei insulinbehandeltem Diabetes werden Teststreifen, Stechhilfe und Lanzetten in der Regel von der GKV übernommen. Bei Typ 2 ohne Insulin ist die Erstattung nur in begründeten Ausnahmen vorgesehen (z. B. Therapieumstellung, Instabilität). Für Hilfsmittel zum Verbrauch steigt die Zuzahlung ab 1. Januar 2027 von höchstens 10 € auf höchstens 15 € im Monat.",
     "tip": "Menge und Begründung stehen im Rezept – bei Ablehnung Rücksprache mit der Praxis."
    },
    {
@@ -1127,7 +1116,7 @@
    {
     "id": "insulin",
     "title": "Insulin, Pens & Nadeln",
-    "text": "Verordnete Insuline und Pen-Nadeln sind Kassenleistung. Für Arzneimittel gilt die gesetzliche Zuzahlung (10 % des Preises, mindestens 5 €, höchstens 10 € je Packung). Es kann Festbetrags- und Rabattvertragsregeln geben.",
+    "text": "Verordnete Insuline und Pen-Nadeln sind Kassenleistung. Für Arzneimittel gilt die gesetzliche Zuzahlung: 10 % des Preises, bis Ende 2026 mindestens 5 € und höchstens 10 € je Packung, ab 1. Januar 2027 mindestens 7,50 € und höchstens 15 € (nie mehr als der Preis des Mittels). Es kann Festbetrags- und Rabattvertragsregeln geben.",
     "tip": "Bei Mehrfachverordnung ggf. Zuzahlungsbefreiung beantragen."
    },
    {
@@ -1157,7 +1146,7 @@
    {
     "id": "copay",
     "title": "Zuzahlung & Belastungsgrenze",
-    "text": "Zuzahlungen sind auf 2 % der jährlichen Bruttoeinnahmen zum Lebensunterhalt begrenzt, bei schwerwiegender chronischer Erkrankung auf 1 %. Vom Einkommen werden Freibeträge für Angehörige abgezogen. Bei Überschreitung erfolgt Befreiung.",
+    "text": "Zuzahlungen sind auf 2 % der jährlichen Bruttoeinnahmen zum Lebensunterhalt begrenzt, bei schwerwiegender chronischer Erkrankung auf 1 %. Vom Einkommen werden Freibeträge für Angehörige abgezogen. Bei Überschreitung erfolgt Befreiung. Die Zuzahlungen selbst steigen ab 1. Januar 2027 um 50 %, die Belastungsgrenzen bleiben gleich.",
     "tip": "Quittungen sammeln und Befreiung bei der Kasse beantragen."
    }
   ],
@@ -1168,6 +1157,60 @@
   ]
  },
  "aktuelles": [
+  {
+   "id": "2026-12-13-zuzahlung-2027",
+   "datum": "2026-12-13",
+   "kategorie": "Recht",
+   "titel": "Höhere Zuzahlungen ab 1. Januar 2027",
+   "text": "Für verschreibungspflichtige Medikamente – also auch Insulin – zahlst du ab 2027 10 % des Preises, mindestens 7,50 € und höchstens 15 € statt bisher 5 bis 10 €. Auch Krankenhaus (15 € pro Tag) und Heilmittel (15 € je Verordnung) werden teurer. Die Belastungsgrenzen von 2 % bzw. 1 % für chronisch Kranke bleiben gleich.",
+   "quelle": "https://www.aok.de/pk/news/gkv-aenderungen-fuer-versicherte-ab-2027/",
+   "quelleName": "AOK – Änderungen für Versicherte ab 2027"
+  },
+  {
+   "id": "2026-12-13-hilfsmittel-verbrauch",
+   "datum": "2026-12-13",
+   "kategorie": "Hilfsmittel",
+   "titel": "Zuzahlung für Verbrauchs-Hilfsmittel: 15 € ab 2027",
+   "text": "Für Hilfsmittel zum Verbrauch steigt die Zuzahlung von höchstens 10 € auf höchstens 15 € im Monat. Wegen eines Versehens im Gesetz galt das formal schon ab 30. Juli 2026; laut Bundesgesundheitsministerium soll bis 31. Dezember 2026 aber die alte Regel gelten.",
+   "quelle": "https://www.apotheke-adhoc.de/nachrichten/detail/politik/bstabg-hoehere-zuzahlung-zu-frueh-in-kraft-getreten/",
+   "quelleName": "apotheke adhoc"
+  },
+  {
+   "id": "2026-12-13-zusatzbeitrag-2027",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "Durchschnittlicher Zusatzbeitrag 2027 bleibt bei 2,9 %",
+   "text": "Das Bundesgesundheitsministerium hat den durchschnittlichen Zusatzbeitrag für 2027 auf 2,9 % festgelegt. Den tatsächlichen Satz bestimmt jede Kasse selbst – viele entscheiden erst im Dezember.",
+   "quelle": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html",
+   "quelleName": "Bundesgesundheitsministerium"
+  },
+  {
+   "id": "2026-12-13-zusatzbeitrag-unterjaehrig",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "Zusatzbeiträge 2026 im Laufe des Jahres geändert",
+   "text": "Mehrere Kassen haben 2026 unterjährig ihren Zusatzbeitrag geändert, z. B. IKK classic 3,40 → 3,85 % (ab August), IKK Südwest 3,25 → 3,87 % (ab April), SKD BKK 2,98 → 3,65 % (ab November) und BKK Herkules 4,38 → 3,48 % (ab Oktober). Der Kassenvergleich zeigt jetzt die aktuellen Werte.",
+   "quelle": "https://www.gesetzlichekrankenkassen.de/zusatzbeitrag/zusatzbeitragsaenderungen.html",
+   "quelleName": "gesetzlichekrankenkassen.de"
+  },
+  {
+   "id": "2026-12-13-fusion-ikk-bb",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "IKK Brandenburg und Berlin ist jetzt IKK gesund plus",
+   "text": "Seit 1. Oktober 2026 gehört die IKK Brandenburg und Berlin zur IKK gesund plus. Versicherte wurden automatisch übernommen und zahlen jetzt deren Zusatzbeitrag (3,39 %). Die Kasse wurde deshalb aus dem Vergleich entfernt.",
+   "quelle": "https://www.krankenkasseninfo.de/ratgeber/nachrichten/guenstiger-ab-oktober-durch-fusion-sinkt-zusatzbeitrag-fuer-mitglieder-der-ikk-mitglieder-in-berlin-und-brandenburgbb-62732.html",
+   "quelleName": "krankenkasseninfo.de"
+  },
+  {
+   "id": "2026-12-13-fusionen-2027",
+   "datum": "2026-12-13",
+   "kategorie": "Krankenkasse",
+   "titel": "Geplante Kassenfusionen zum 1. Januar 2027",
+   "text": "BKK Pfalz und mkk – meine krankenkasse wollen sich zur „mkk – meine krankenkasse“ zusammenschließen, außerdem BKK firmus mit BKK Rieker.RICOSTA.Weisser. Abgesagt sind die Fusionen BKK firmus/BKK Pfaff, BIG direkt gesund/Salus BKK und vivida bkk/BKK Scheufelen.",
+   "quelle": "https://www.krankenkassen-transparent.de/krankenkassen-fusionen",
+   "quelleName": "krankenkassen-transparent.de"
+  },
   {
    "id": "2026-12-12-app-aktualisierung",
    "datum": "2026-12-12",
