@@ -1,5 +1,0 @@
-DiaKompass 1.3.0
-- Wissensbank: neue Bereiche „Insuline A–Z“ und „Medikamente A–Z“ mit 33 Steckbriefen (Wirkung, Wirkzeiten, Nebenwirkungen, Warnzeichen, Lagerung, Marktstand Dezember 2026)
-- Insulin-Einträge: Präparat jetzt aus einer Liste wählbar (freie Eingabe bleibt)
-- Medikamentenliste: Kyinsu ergänzt; Byetta, Bydureon und Lyxumia als nicht mehr erhältlich gekennzeichnet
-- Insulin-Rechner: Beispielnamen aktualisiert

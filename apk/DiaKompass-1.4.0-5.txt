@@ -1,0 +1,4 @@
+DiaKompass 1.4.0
+- Neue untere Leiste: Start, Werte, Eintragen (+), Auswertung, Mehr – alle anderen Bereiche als Kacheln unter „Mehr“
+- Neue Startübersicht: letzter Wert groß mit Zielbereich, Tageskurve, Zeit im Ziel heute, Tageswerte, nächste Erinnerung, letzte Einträge
+- Neues Eintragen-Fenster für Zucker, Insulin, Essen und Notiz mit großen Zifferntasten
