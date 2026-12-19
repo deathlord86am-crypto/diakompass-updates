@@ -1,4 +1,0 @@
-Neu in Version 1.2.0:
-• Sensorwerte automatisch übernehmen: Blutzucker aus Android Health Connect (z. B. Dexcom oder Juggluco), ab Android 14
-• Insulin-Rechner zieht jetzt aktives Insulin ab (Wirkdauer und Insulinart in den Faktoren einstellen)
-• Tägliche automatische Sicherung in Downloads/DiaKompass/Sicherungen (die letzten 7 bleiben)
