@@ -1,0 +1,5 @@
+Neu in Version 1.5.0:
+- Medikamente: Orforglipron-Tablette (Foundayo) neu im Katalog und in der Wissensbank (EU-Zulassung Dezember 2026)
+- Insuline: neue Hinweise zu Insulin-aspart-Biosimilars und zum Wocheninsulin Onswik
+- 6 neue Winter-Rezepte (Filter „Neu“), z. B. Rotkohl-Orangen-Salat, Pastinaken-Ingwer-Suppe, Dinkel-Quark-Brötchen
+- 7 neue Zutaten: Rotkohl, Pastinaken, Orangen, Mandarinen, Kürbiskerne, Ingwer, Ricotta
