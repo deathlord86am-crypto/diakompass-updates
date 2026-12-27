@@ -1,0 +1,5 @@
+DiaKompass 1.6.0
+- Foundayo: Marktstart im Januar 2027 angekündigt, Einnahme unabhängig vom Essen
+- 6 neue Winterrezepte (Filter „Neu“): Grünkohl-Rührei, Feldsalat mit Granatapfel, Grünkohl-Bohnen-Eintopf, überbackener Chicorée, Roggen-Kefir-Brot, Zitronen-Kefir-Kuchen
+- 8 neue Zutaten: Grünkohl, Feldsalat, Chicorée, Kiwi, Granatapfelkerne, Kefir, Roggenvollkornmehl, weiße Bohnen
+- Einkaufsliste: Vollkornmehle unter „Getreide & Backzutaten“
